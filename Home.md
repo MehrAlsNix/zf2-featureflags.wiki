@@ -1,7 +1,7 @@
 # zf2-featureflags
 Feature toggling for ZF2.
 
-This module is powered by `qandidate-labs/qandidate-toggle`.
+This module akt like an wrapper for `qandidate-labs/qandidate-toggle`.
 
 Read more about their feature toggling:
 - http://labs.qandidate.com/blog/2014/08/18/a-new-feature-toggling-library-for-php/
